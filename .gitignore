@@ -1,0 +1,17 @@
+# 鎵撳寘浜х墿
+*.zip
+
+# 鍐椾綑瀛椾綋锛堝凡瑙ｅ帇鍒版牴鐩綍鐨勫崟涓枃浠讹級
+SourceHanSerifCN/
+
+# 涓嶅啀浣跨敤鐨勬棫瀛椾綋
+LXGWWenKai-*
+
+# macOS 娈嬬暀
+.DS_Store
+__MACOSX
+
+# 旧字重（不再使用）
+*SemiBold*
+*-Semibold.*
+*-SemiBold.*

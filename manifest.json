@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "Gemini 思源宋体 + Source Serif 4",
+    "version": "1.4",
+    "description": "英文 Source Serif 4 SemiBold + 中文思源宋体 SemiBold，混排微调",
+    "host_permissions": [
+        "https://gemini.google.com/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": ["https://gemini.google.com/*"],
+            "js": ["content.js"],
+            "run_at": "document_end"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": ["SourceHanSerifCN-Medium.otf", "SourceHanSerifCN-Bold.otf", "SourceSerif4-Regular.ttf", "SourceSerif4-Bold.ttf"],
+            "matches": ["https://gemini.google.com/*"]
+        }
+    ]
+}
